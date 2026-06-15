@@ -10,13 +10,13 @@
 
 ## 📑 Table of Contents
 
-- [Project Overview](#project-overview)
-- [Dataset Description](#dataset-description)
-- [Project Structure](#project-structure)
-- [Database Schema](#database-schema)
-- [Feature Engineering](#feature-engineering)
-- [Analysis Framework](#analysis-framework)
-- [Key Findings](#key-findings)
+- [Project Overview](#-project-overview)
+- [Dataset Description](#-dataset-description)
+- [Project Structure](#-project-structure)
+- [Database Schema](#️-database-schema)
+- [Feature Engineering](#️-feature-engineering)
+- [Analysis Framework](#-analysis-framework)
+- [Key Findings](#-key-findings)
 - [Advanced SQL Techniques Used](#-advanced-sql-techniques-used)
 
 
